@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/quote-machine/static/css/main.01d3ff5b.css",
+    "main.js": "/quote-machine/static/js/main.47c28b68.js",
+    "static/js/453.dba8e6aa.chunk.js": "/quote-machine/static/js/453.dba8e6aa.chunk.js",
+    "index.html": "/quote-machine/index.html",
+    "main.01d3ff5b.css.map": "/quote-machine/static/css/main.01d3ff5b.css.map",
+    "main.47c28b68.js.map": "/quote-machine/static/js/main.47c28b68.js.map",
+    "453.dba8e6aa.chunk.js.map": "/quote-machine/static/js/453.dba8e6aa.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.01d3ff5b.css",
+    "static/js/main.47c28b68.js"
+  ]
+}
